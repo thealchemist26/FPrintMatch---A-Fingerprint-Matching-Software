@@ -1,0 +1,7 @@
+ipywidgets>=8
+matplotlib
+notebook
+numpy
+pillow
+scikit-image
+scipy
